@@ -1,6 +1,6 @@
 import onnxruntime as ort
-from to_tensor import image_to_tensor
-from softmax import softmax
+from utils.to_tensor import image_to_tensor
+from utils.softmax import softmax
 
 vocab = ["fresh", "other", "rotten"]
 

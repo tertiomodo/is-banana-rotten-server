@@ -8,7 +8,8 @@ def image_to_tensor(image_bytes):
 
     img = Image.open(file_like_object)
     img = img.convert(mode="RGB")
-    img = img.resize((224, 224), Image.Resampling.BILINEAR)
+    img = img.resize((256, 256), Image.Resampling.BILINEAR)
+    img = img.crop((16, 16, 240, 240))  # returns (224, 224) - necessary image size
 
     arr = np.array(img)
     x = arr / 255
